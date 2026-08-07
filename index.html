@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+THESIS: Smoother skin without the recurring errand of waxing; the category default is a clinical grid of stock spa photos with a generic "book now" button, refused here.
+OWN-WORLD: Warm ivory ground, deep espresso ink, a single warm gold accent used decisively (rules, CTA, numerals). Cormorant Garamond display over Manrope body, editorial not clinical.
+STORY: A Nasr City visitor lands, reads real proof (4.4 stars, 74 Google reviews) before any claim, sees the actual treatment moment and room, and books on WhatsApp in one tap.
+FIRST VIEWPORT: Asymmetric split hero, headline and proof stacked left at roughly 55%, the treatment photo right at 45%, gold rule anchoring the CTA pair beneath the subhead.
+FORM: Editorial asymmetric split hero, chosen directly from the pinned "Laser and Me" reference (warm cream and gold, before/after-adjacent premium clinic register); no concept-seed roll available (Node.js absent in this environment), assignment made by honoring the brief's pinned direction per impeccable's own precedence rule.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md.
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yours Clinic — Laser Hair Removal in Nasr City, Cairo</title>
+<meta name="description" content="Laser hair removal in Nasr City, Cairo. 4.4 stars from 74 Google reviews. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Yours Clinic, home">
+    <span class="nav__mark-line1">Yours</span>
+    <span class="nav__mark-line2">Clinic</span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#treatments">Treatments</a>
+    <a href="#clinic">The Clinic</a>
+    <a href="#reviews">Reviews</a>
+  </nav>
+  <a class="nav__cta" href="https://wa.me/201020691808" target="_blank" rel="noopener">Book on WhatsApp</a>
+  <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navMobile">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="nav-mobile" id="navMobile">
+  <a href="#treatments">Treatments</a>
+  <a href="#clinic">The Clinic</a>
+  <a href="#reviews">Reviews</a>
+  <a class="nav-mobile__cta" href="https://wa.me/201020691808" target="_blank" rel="noopener">Book on WhatsApp</a>
+  <a class="nav-mobile__phone" href="tel:+201020691808">Call +20 10 2069 1808</a>
+</div>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero__grid">
+      <div class="hero__copy reveal">
+        <h1 class="hero__headline">Fewer appointments.<br><em>Smoother skin.</em></h1>
+        <p class="hero__sub">Laser hair removal in Nasr City, from a clinic Cairo already trusts. Real results, no guesswork.</p>
+
+        <div class="hero__proof" aria-label="Rating">
+          <span class="hero__stars" aria-hidden="true">★★★★<span class="hero__star-half">★</span></span>
+          <span class="hero__proof-text"><strong>4.4</strong> from <strong>74</strong> Google reviews</span>
+        </div>
+
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="https://wa.me/201020691808" target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn btn--ghost" href="tel:+201020691808">Call +20 10 2069 1808</a>
+        </div>
+
+        <p class="hero__location">Nasr City, Cairo</p>
+      </div>
+
+      <div class="hero__media reveal" data-reveal-delay="120">
+        <img src="images/hero-treatment.jpg" alt="A calm client receiving a professional skin treatment at a clinic" width="1600" height="2400" fetchpriority="high">
+        <div class="hero__media-frame"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="treatments" id="treatments">
+    <div class="treatments__head reveal">
+      <h2>Every area, one machine.</h2>
+      <p>Book the area that's actually taking up your Saturday mornings.</p>
+    </div>
+
+    <div class="treatments__rail" id="treatmentsRail">
+      <article class="t-card t-card--lg reveal">
+        <span class="t-card__num">01</span>
+        <h3>Full Body</h3>
+        <p>Everything, in one series. The one most clients land on after their first area.</p>
+      </article>
+      <article class="t-card reveal" data-reveal-delay="50">
+        <h3>Underarms</h3>
+        <p>Quick sessions, fast turnaround.</p>
+      </article>
+      <article class="t-card reveal" data-reveal-delay="100">
+        <h3>Full Legs</h3>
+        <p>The most-requested single area.</p>
+      </article>
+      <article class="t-card reveal" data-reveal-delay="150">
+        <h3>Bikini Line</h3>
+        <p>Private room, female technicians.</p>
+      </article>
+      <article class="t-card reveal" data-reveal-delay="200">
+        <h3>Arms</h3>
+        <p>Full arm or half, your call.</p>
+      </article>
+      <article class="t-card reveal" data-reveal-delay="250">
+        <h3>Face</h3>
+        <p>Upper lip, chin, jawline.</p>
+      </article>
+    </div>
+    <p class="treatments__note">Ask on WhatsApp for pricing specific to your area and skin type. No two treatment plans are the same.</p>
+  </section>
+
+  <section class="clinic" id="clinic">
+    <div class="clinic__media reveal">
+      <img src="images/clinic-interior.jpg" alt="Yours Clinic treatment room in Nasr City" width="1600" height="2400" loading="lazy">
+    </div>
+    <div class="clinic__copy reveal" data-reveal-delay="100">
+      <h2>A room built for this, not a leftover office.</h2>
+      <p>Yours Clinic operates out of a dedicated treatment space in Nasr City, not a converted salon chair. Equipment maintained on schedule, one client at a time, no rushing between appointments.</p>
+      <ul class="clinic__list">
+        <li>Private treatment rooms</li>
+        <li>Licensed technicians</li>
+        <li>Consultation before your first session</li>
+      </ul>
+      <a class="link-underline" href="https://wa.me/201020691808" target="_blank" rel="noopener">Ask about your first visit &rarr;</a>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="reviews__inner reveal">
+      <div class="reviews__score">
+        <span class="reviews__number">4.4</span>
+        <div class="reviews__stars-col">
+          <span class="reviews__stars" aria-hidden="true">★★★★<span class="hero__star-half">★</span></span>
+          <span class="reviews__count">74 Google reviews</span>
+        </div>
+      </div>
+      <p class="reviews__line">Every review is from a real client who booked, showed up, and left a rating on Google. We don't write our own.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-band__inner reveal">
+      <h2>Book your first session.</h2>
+      <p>Message us on WhatsApp, or call directly. Nasr City, Cairo.</p>
+      <div class="cta-band__ctas">
+        <a class="btn btn--primary btn--on-dark" href="https://wa.me/201020691808" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn--ghost btn--on-dark" href="tel:+201020691808">+20 10 2069 1808</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__mark">Yours Clinic</div>
+  <p class="footer__meta">Nasr City, Cairo &middot; +20 10 2069 1808</p>
+  <p class="footer__copy">&copy; 2026 Yours Clinic. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
